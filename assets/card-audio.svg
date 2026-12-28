@@ -1,7 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 84" role="img" aria-labelledby="title desc">
-  <title id="title">Audio-Visualizer</title>
-  <desc id="desc">Real-time audio meters for Windows</desc>
-  <rect x="1" y="1" width="778" height="82" rx="5" fill="#0D1320" stroke="#303644" stroke-width="2"/>
-  <text x="28" y="26" fill="#D3C8FF" font-family="monospace" font-size="14" letter-spacing="1">// AUDIO</text>
-  <text x="28" y="62" fill="#E7ECF5" font-family="Sora, Arial, sans-serif" font-size="29" font-weight="700">Audio-Visualizer</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 112" role="img" aria-labelledby="title desc">
+  <title id="title">Audio Visualizer</title>
+  <desc id="desc">Real-time audio meters for Windows.</desc>
+  <path fill="#080f14" d="M0 0h840v112H0z"/>
+  <path fill="#192c34" d="M3 3h834v105H3z"/>
+  <path fill="#3c5b66" d="M3 3h834v2H5v103H3z"/>
+
+  <path fill="#0b171e" stroke="#304b56" stroke-width="2" d="M23 20h66v72H23z"/>
+  <path fill="#9ac5cc" d="M34 53V43h5v-7h8v-4h18v4h8v7h5v10h-5V44h-6v-6H45v6h-6v9zM34 54h12v20h-8v-4h-4zM66 54h12v16h-4v4h-8z"/>
+
+  <g fill="#edf2ec" font-family="monospace">
+    <text x="116" y="49" font-size="33" font-weight="700">Audio Visualizer</text>
+    <text x="116" y="80" font-size="22" fill="#c3d3d5">Live audio meters for Windows</text>
+  </g>
+
+  <path fill="#0b171e" stroke="#304b56" stroke-width="2" d="M618 20h158v72H618z"/>
+  <path stroke="#28434f" d="M625 37h144m-144 19h144m-144 19h144"/>
+  <path fill="#57949f" d="M633 67h8v11h-8zM647 55h8v23h-8zM661 45h8v33h-8zM675 60h8v18h-8zM689 36h8v42h-8zM703 49h8v29h-8zM717 40h8v38h-8zM731 58h8v20h-8zM745 65h8v13h-8z"/>
+  <path fill="#e3a475" d="M689 31h8v3h-8zM717 35h8v3h-8z"/>
+  <path fill="#e3a475" d="M800 44h5v5h5v5h5v5h-5v5h-5v5h-5v-5h5v-5h5v-5h-5v-5h-5z"/>
 </svg>

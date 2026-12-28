@@ -1,7 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 84" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 72" role="img" aria-labelledby="title desc">
   <title id="title">Logovo Dushnil</title>
-  <desc id="desc">Personal hub for code, apps, music and more</desc>
-  <rect x="1" y="1" width="778" height="82" rx="5" fill="#0D1320" stroke="#3D3655" stroke-width="2"/>
-  <text x="28" y="26" fill="#D3C8FF" font-family="monospace" font-size="14" letter-spacing="1">// WEBSITE</text>
-  <text x="28" y="62" fill="#E7ECF5" font-family="Sora, Arial, sans-serif" font-size="29" font-weight="700">Logovo Dushnil</text>
+  <desc id="desc">My personal site for code, apps and music.</desc>
+  <path fill="#080f14" d="M0 0h840v72H0z"/>
+  <path fill="#19272c" d="M3 3h834v65H3z"/>
+  <path fill="#43575c" d="M3 3h834v2H5v63H3z"/>
+
+  <path fill="#0b171e" stroke="#304b56" stroke-width="2" d="M23 12h66v47H23z"/>
+  <path fill="#e3a475" fill-rule="evenodd" d="M39 23h34v25H39zM42 30v15h28V30z"/>
+
+  <g font-family="monospace">
+    <text x="116" y="46" fill="#edf2ec" font-size="29" font-weight="700">Logovo Dushnil</text>
+    <text x="401" y="45" fill="#c3d3d5" font-size="22">My personal site</text>
+  </g>
+  <path fill="#e3a475" d="M798 24h18v18h-5V32l-13 13-4-4 13-12h-9z"/>
 </svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 124" role="img" aria-labelledby="title desc">
+  <title id="title">Helvior</title>
+  <desc id="desc">Python tools for video, audio and the terminal.</desc>
+  <path fill="#080f14" d="M0 0h840v124H0z"/>
+  <path fill="#15262e" d="M3 3h834v117H3z"/>
+  <path fill="#3c5b66" d="M3 3h834v2H5v115H3z"/>
+  <path fill="#77aeb8" d="M5 5h93v3H5z"/>
+
+  <path fill="#0b171e" stroke="#304b56" stroke-width="2" d="M23 24h66v76H23z"/>
+  <path fill="#9ac5cc" d="M34 47h7v5h7v5h7v8h-7v5h-7v5h-7v-7h7v-5h7v-4h-7v-5h-7z"/>
+  <path fill="#e3a475" d="M55 72h22v5H55z"/>
+
+  <g transform="translate(116 27) scale(5)" fill="#edf2ec" shape-rendering="crispEdges">
+    <path d="M0 0h1v7H0zM4 0h1v7H4zM1 3h3v1H1z"/>
+    <path d="M6 0h5v1H7v2h3v1H7v2h4v1H6z"/>
+    <path d="M12 0h1v6h4v1h-5z"/>
+    <path d="M18 0h1v5h-1zM22 0h1v5h-1zM19 5h1v1h-1zM21 5h1v1h-1zM20 6h1v1h-1z"/>
+    <path d="M24 0h5v1h-2v5h2v1h-5V6h2V1h-2z"/>
+    <path d="M31 0h3v1h-3zM30 1h1v5h-1zM34 1h1v5h-1zM31 6h3v1h-3z"/>
+    <path d="M36 0h4v1h-3v2h3v1h-3v3h-1zM40 1h1v2h-1zM38 4h1v1h-1zM39 5h1v1h-1zM40 6h1v1h-1z"/>
+  </g>
+
+  <text x="116" y="93" fill="#c3d3d5" font-family="monospace" font-size="23">Python tools for video, audio and the terminal.</text>
+  <path fill="#36535e" d="M740 36h74v2h-74z"/>
+  <path fill="#172932" stroke="#3c5b66" stroke-width="2" d="M744 32h9v10h-9zM765 32h9v10h-9z"/>
+  <path fill="#e3a475" d="M786 32h10v10h-10z"/>
+</svg>

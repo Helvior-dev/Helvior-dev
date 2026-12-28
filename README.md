@@ -1,17 +1,16 @@
-<div align="center">
-  <img src="assets/profile-banner.gif" alt="Animated night scene with a ship at sea" width="600">
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night-train-poster.webp">
+    <img src="./assets/night-train.gif" alt="Snow falling beside a train and a figure under a bridge at night." width="840">
+  </picture><br>
+  <img src="./assets/card-profile.svg" alt="Helvior. Python tools for video, audio and the terminal." width="840">
+</p>
 
-  <h1>Hi, I'm Helvior</h1>
-  <p><samp>// code, media tools &amp; automation</samp></p>
-  <p>I build Python tools for media workflows and the command line.</p>
-</div>
+<p align="center">
+  <a href="https://github.com/Helvior-dev/Audio-Visualizer"><img src="./assets/card-audio.svg" alt="Audio Visualizer. Live audio meters for Windows." width="840"></a><br>
+  <a href="https://github.com/Helvior-dev/Logovo-Downloads"><img src="./assets/card-cli.svg" alt="Logovo Downloads. Download video and audio from the web." width="840"></a>
+</p>
 
-## Website
-
-[Logovo Dushnil](https://logovo-dushnil.vercel.app/) - my personal hub for code, apps, music, and more.
-
-## Selected projects
-
-- [Logovo-Downloads](https://github.com/Helvior-dev/Logovo-Downloads) - download video and audio from multiple platforms.
-- [Shorts-Downloader-Bot](https://github.com/Helvior-dev/Shorts-Downloader-Bot) - download short-form videos through a Telegram bot.
-- [Audio-Visualizer](https://github.com/Helvior-dev/Audio-Visualizer) - real-time audio meters for Windows.
+<p align="center">
+  <a href="https://logovo-dushnil.vercel.app/"><img src="./assets/card-site.svg" alt="Logovo Dushnil. My personal site for code, apps and music." width="840"></a>
+</p>

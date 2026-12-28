@@ -1,7 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 84" role="img" aria-labelledby="title desc">
-  <title id="title">CLI-Media-Downloader</title>
-  <desc id="desc">Media downloads and organization from the terminal</desc>
-  <rect x="1" y="1" width="778" height="82" rx="5" fill="#0D1320" stroke="#303644" stroke-width="2"/>
-  <text x="28" y="26" fill="#D3C8FF" font-family="monospace" font-size="14" letter-spacing="1">// CODE</text>
-  <text x="28" y="62" fill="#E7ECF5" font-family="Sora, Arial, sans-serif" font-size="29" font-weight="700">CLI-Media-Downloader</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 94" role="img" aria-labelledby="title desc">
+  <title id="title">Logovo Downloads</title>
+  <desc id="desc">Download video and audio from multiple platforms.</desc>
+  <path fill="#080f14" d="M0 0h840v94H0z"/>
+  <path fill="#15262e" d="M3 3h834v87H3z"/>
+  <path fill="#3c5b66" d="M3 3h834v2H5v85H3z"/>
+
+  <path fill="#0b171e" stroke="#304b56" stroke-width="2" d="M23 15h66v64H23z"/>
+  <path fill="#9ac5cc" d="M53 24h6v19h8v6h-5v5h-4v5h-4v-5h-4v-5h-5v-6h8zM36 56h6v10h28V56h6v16H36z"/>
+
+  <g fill="#edf2ec" font-family="monospace">
+    <text x="116" y="40" font-size="31" font-weight="700">Logovo Downloads</text>
+    <text x="116" y="70" font-size="22" fill="#c3d3d5">Download video and audio from the web</text>
+  </g>
+  <path fill="#9ac5cc" d="M800 35h5v5h5v5h5v5h-5v5h-5v5h-5v-5h5v-5h5v-5h-5v-5h-5z"/>
 </svg>
